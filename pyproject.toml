@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dev-toolkit"
+version = "0.1.0"
+description = "A comprehensive developer toolkit CLI for everyday tasks"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "MysteryMulberry"}]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.scripts]
+devtool = "dev_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
